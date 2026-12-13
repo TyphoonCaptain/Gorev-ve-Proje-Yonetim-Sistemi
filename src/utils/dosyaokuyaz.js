@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
+// JSON dosyasının yolu
 const dataPath = path.join(__dirname, '..', '..', 'data', 'taskmanager.json');
 
 // JSON dosyasından veri okuma
@@ -10,7 +11,6 @@ async function dosyaOku() {
         return JSON.parse(data);
 
     } catch (error) {
-
         // Dosya bulunamadıysa oluştur
         if (error.code === 'ENOENT') {
             await dosyaYaz([]);

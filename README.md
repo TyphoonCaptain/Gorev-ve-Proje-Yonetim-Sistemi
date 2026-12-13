@@ -51,6 +51,7 @@ Görev ve Proje Yönetim Sistemi/
 │   ├── postman-get.png
 │   ├── postman-post.png
 │   └── logging.png
+│   └── ...
 │
 ├── data/
 │   ├── taskmanager.json

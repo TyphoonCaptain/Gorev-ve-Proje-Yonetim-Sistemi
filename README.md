@@ -60,9 +60,75 @@ Görev ve Proje Yönetim Sistemi/
 
 ## API Endpointleri
 
-Bu bölümde projede bulunan endpointler, HTTP metotları, kullanım amaçları ve Postman test örnekleri açıklanacaktır.
+### 1. GET - Görevleri Listeleme
 
-> Postman endpoint ve test ekran görüntüleri eklendikten sonra bu bölüm gerçek endpointlere göre doldurulacaktır.
+Tüm görevleri listelemek için kullanılır.
+
+**Endpoint:**
+`GET /api/tasks/`
+
+**Postman Testi:**
+
+![GET Tasks](./images/postman-get.png)
+
+### 2. GET - ID'ye Bağlı Görevi Listeleme
+
+Sadece endpoint bölümünde belirtilen ID'ye göre görevi getirir.
+
+**Endpoint:**
+`GET /api/tasks/:id`
+
+**Postman Testi:**
+
+![GET Tasks](./images/postman-get-id.png)
+
+### 3. GET - Search, Filter ve Sort
+
+Search, Filter ve Sort endpointleri ile veriler üzerinde sıralama, filtreleme ve arama metodları oluşturulur.
+
+**Endpointler:**
+`GET /api/tasks/search?title=sayfası`
+`GET /api/tasks/filter?status=pending`
+`GET /api/tasks/sort?sortBy=priority&order=asc`
+
+**Postman Testleri:**
+
+![GET Tasks](./images/postman-get-search.png)
+![GET Tasks](./images/postman-get-filter.png)
+![GET Tasks](./images/postman-get-sort.png)
+
+### 4. POST - Görev ekleme
+
+Görev ekleme işlemi için kullanılır.
+
+**Endpoint:**
+`POST /api/tasks/`
+
+**Postman Testi:**
+
+![POST Tasks](./images/postman-post.png)
+
+### 5. PUT - Görev güncelleme
+
+Belirli ID'ye göre Görev güncelleme işlemi için kullanılır.
+
+**Endpoint:**
+`PUT /api/tasks/:id`
+
+**Postman Testi:**
+
+![POST Tasks](./images/postman-put.png)
+
+### 6. DELETE - Görev güncelleme
+
+Belirli ID'ye göre Görev silme işlemi için kullanılır.
+
+**Endpoint:**
+`DELETE /api/tasks/:id`
+
+**Postman Testi:**
+
+![POST Tasks](./images/postman-delete.png)
 
 ## Loglama
 
